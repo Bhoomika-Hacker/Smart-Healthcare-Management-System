@@ -1,8 +1,5 @@
 # Smart-Healthcare-Management-System
 A Smart Healthcare Management System that performs patient risk assessment, health insurance eligibility verification, emergency patient prioritization, and generates detailed healthcare reports through an interactive console interface.
-# 🏥 Smart Healthcare Management System
-
-A Python-based **Smart Healthcare Management System** designed to simulate essential hospital operations, including patient risk assessment and health insurance eligibility verification. The project provides an interactive console interface to assist healthcare professionals in making quick and informed decisions.
 
 ---
 
